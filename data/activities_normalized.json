@@ -22254,5 +22254,31 @@
     "start_date_local": "2026-11-29T09:42:43Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21173494103",
+    "moving_time": 2904.0,
+    "name": "Full Body @ PERFIT",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-30T06:02:55Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 5067.8,
+    "elevation_gain": 45.0,
+    "id": "21180337363",
+    "moving_time": 1835.0,
+    "name": "EZ 30",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-30T18:24:11Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
