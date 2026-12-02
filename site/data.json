@@ -15425,6 +15425,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21180337363",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 6,
+      "name": "Full body @ PERFIT",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21185420219",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30550,6 +30559,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2904.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21185420219"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2514.0
         }
       },
       "Yoga": {
@@ -30565,7 +30583,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T05:15:45.859256+00:00",
+  "generated_at": "2026-12-02T12:44:54.523124+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",
