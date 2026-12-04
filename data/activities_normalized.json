@@ -22293,5 +22293,18 @@
     "start_date_local": "2026-12-01T06:08:10Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 8656.9,
+    "elevation_gain": 0.0,
+    "id": "21228989767",
+    "moving_time": 3709.0,
+    "name": "Hyrox Doubles: London Excel - 1:01:47",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T14:10:20Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
