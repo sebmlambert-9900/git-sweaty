@@ -15443,6 +15443,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21228989767",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 17,
+      "name": "Evening Run - 8km",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21253471435",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29790,6 +29799,15 @@
           "distance": 8656.9,
           "elevation_gain": 0.0,
           "moving_time": 3709.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21253471435"
+          ],
+          "count": 1,
+          "distance": 8254.4,
+          "elevation_gain": 55.0,
+          "moving_time": 2797.0
         }
       },
       "Walk": {
@@ -30601,7 +30619,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:03:11.575824+00:00",
+  "generated_at": "2026-12-06T22:07:18.283330+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",
