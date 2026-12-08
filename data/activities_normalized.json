@@ -22319,5 +22319,18 @@
     "start_date_local": "2026-12-06T17:32:48Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21257445607",
+    "moving_time": 2583.0,
+    "name": "Full Body @ PERFIT",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-07T06:11:26Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
