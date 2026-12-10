@@ -22345,5 +22345,18 @@
     "start_date_local": "2026-12-08T06:07:35Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21282145049",
+    "moving_time": 2975.0,
+    "name": "Capacity @ PERFIT",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-09T05:55:57Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
   }
 ]
