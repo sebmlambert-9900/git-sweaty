@@ -15497,6 +15497,24 @@
       "type": "HighIntensityIntervalTraining",
       "url": "https://www.strava.com/activities/21305314120",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 7,
+      "name": "Super Saturday @ PERFIT",
+      "subtype": "HighIntensityIntervalTraining",
+      "type": "HighIntensityIntervalTraining",
+      "url": "https://www.strava.com/activities/21316334756",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 9,
+      "name": "1 hr / 10km - City loop \u2744\ufe0f",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21317744161",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28471,6 +28489,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2356.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21316334756"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2462.0
         }
       },
       "Hike": {
@@ -29880,6 +29907,15 @@
           "distance": 8270.3,
           "elevation_gain": 81.0,
           "moving_time": 2728.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21317744161"
+          ],
+          "count": 1,
+          "distance": 10357.7,
+          "elevation_gain": 91.0,
+          "moving_time": 3631.0
         }
       },
       "Walk": {
@@ -30709,7 +30745,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:18:09.003327+00:00",
+  "generated_at": "2026-12-13T05:44:50.440819+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",

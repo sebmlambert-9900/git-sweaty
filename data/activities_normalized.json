@@ -22384,5 +22384,31 @@
     "start_date_local": "2026-12-11T06:00:01Z",
     "type": "HighIntensityIntervalTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21316334756",
+    "moving_time": 2462.0,
+    "name": "Super Saturday @ PERFIT",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-12T07:43:48Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 10357.7,
+    "elevation_gain": 91.0,
+    "id": "21317744161",
+    "moving_time": 3631.0,
+    "name": "1 hr / 10km - City loop \u2744\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T09:33:03Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
