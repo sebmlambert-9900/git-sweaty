@@ -15524,6 +15524,33 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21339427542",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 6,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21362795314",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 18,
+      "name": "Round the block",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21362795454",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 5,
+      "name": "Capacity @ PERFIT",
+      "subtype": "HighIntensityIntervalTraining",
+      "type": "HighIntensityIntervalTraining",
+      "url": "https://www.strava.com/activities/21362795532",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28507,6 +28534,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2462.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21362795532"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2840.0
         }
       },
       "Hike": {
@@ -29925,6 +29961,15 @@
           "distance": 10357.7,
           "elevation_gain": 91.0,
           "moving_time": 3631.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21362795454"
+          ],
+          "count": 1,
+          "distance": 4861.2,
+          "elevation_gain": 34.0,
+          "moving_time": 1431.0
         }
       },
       "Walk": {
@@ -30748,6 +30793,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2727.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21362795314"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2698.0
         }
       },
       "Yoga": {
@@ -30763,7 +30817,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:44:57.271867+00:00",
+  "generated_at": "2026-12-16T07:13:41.932445+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",

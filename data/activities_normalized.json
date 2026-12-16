@@ -22423,5 +22423,44 @@
     "start_date_local": "2026-12-14T06:08:43Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21362795314",
+    "moving_time": 2698.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-15T06:06:20Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 4861.2,
+    "elevation_gain": 34.0,
+    "id": "21362795454",
+    "moving_time": 1431.0,
+    "name": "Round the block",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T18:23:11Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21362795532",
+    "moving_time": 2840.0,
+    "name": "Capacity @ PERFIT",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-16T05:50:59Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
   }
 ]
