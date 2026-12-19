@@ -22462,5 +22462,18 @@
     "start_date_local": "2026-12-16T05:50:59Z",
     "type": "HighIntensityIntervalTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 10291.5,
+    "elevation_gain": 76.0,
+    "id": "21397662993",
+    "moving_time": 3159.0,
+    "name": "10km City Loop \u2600\ufe0f \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T11:00:29Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
