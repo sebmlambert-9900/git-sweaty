@@ -22488,5 +22488,31 @@
     "start_date_local": "2026-12-20T07:31:05Z",
     "type": "HighIntensityIntervalTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21417023380",
+    "moving_time": 2825.0,
+    "name": "Full Body @ PERFIT",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-21T06:06:15Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 8271.2,
+    "elevation_gain": 59.0,
+    "id": "21423915626",
+    "moving_time": 2706.0,
+    "name": "Monday Rain Club - 3-2-1s \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T18:13:43Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

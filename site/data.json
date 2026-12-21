@@ -15569,6 +15569,24 @@
       "type": "HighIntensityIntervalTraining",
       "url": "https://www.strava.com/activities/21406650231",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 6,
+      "name": "Full Body @ PERFIT",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21417023380",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 18,
+      "name": "Monday Rain Club - 3-2-1s \ud83c\udf27\ufe0f",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21423915626",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30006,6 +30024,15 @@
           "distance": 10291.5,
           "elevation_gain": 76.0,
           "moving_time": 3159.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21423915626"
+          ],
+          "count": 1,
+          "distance": 8271.2,
+          "elevation_gain": 59.0,
+          "moving_time": 2706.0
         }
       },
       "Walk": {
@@ -30838,6 +30865,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2698.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21417023380"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2825.0
         }
       },
       "Yoga": {
@@ -30853,7 +30889,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T18:57:17.160601+00:00",
+  "generated_at": "2026-12-21T22:17:16.096559+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",
