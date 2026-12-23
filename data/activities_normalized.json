@@ -22527,5 +22527,18 @@
     "start_date_local": "2026-12-22T06:04:09Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 10087.2,
+    "elevation_gain": 90.0,
+    "id": "21444142684",
+    "moving_time": 2882.0,
+    "name": "10km City Loop",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T13:31:10Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
