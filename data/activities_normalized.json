@@ -22540,5 +22540,18 @@
     "start_date_local": "2026-12-23T13:31:10Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21460710152",
+    "moving_time": 1993.0,
+    "name": "Merry Christmas @ PERFIT \ud83c\udf84",
+    "raw_activity_type": "Workout",
+    "raw_type": "HighIntensityIntervalTraining",
+    "start_date_local": "2026-12-25T06:26:46Z",
+    "type": "HighIntensityIntervalTraining",
+    "year": 2026
   }
 ]
