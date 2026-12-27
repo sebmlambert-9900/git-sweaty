@@ -15614,6 +15614,15 @@
       "type": "HighIntensityIntervalTraining",
       "url": "https://www.strava.com/activities/21460710152",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 7,
+      "name": "Hyrox @ PERFIT",
+      "subtype": "HighIntensityIntervalTraining",
+      "type": "HighIntensityIntervalTraining",
+      "url": "https://www.strava.com/activities/21482220729",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28624,6 +28633,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1993.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21482220729"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3851.0
         }
       },
       "Hike": {
@@ -30943,7 +30961,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:10:53.477168+00:00",
+  "generated_at": "2026-12-27T19:15:55.266340+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",
