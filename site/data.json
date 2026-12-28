@@ -15623,6 +15623,33 @@
       "type": "HighIntensityIntervalTraining",
       "url": "https://www.strava.com/activities/21482220729",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 8,
+      "name": "Full Body @ PERFIT",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21493654846",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 11,
+      "name": "Padel \ud83d\udc40 \ud83c\udfbe",
+      "subtype": "Padel",
+      "type": "Padel",
+      "url": "https://www.strava.com/activities/21496290027",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 18,
+      "name": "8km Cathedral Loop",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21501053524",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -28783,6 +28810,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5180.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21496290027"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4497.0
         }
       },
       "Racquetball": {
@@ -30096,6 +30132,15 @@
           "distance": 10087.2,
           "elevation_gain": 90.0,
           "moving_time": 2882.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21501053524"
+          ],
+          "count": 1,
+          "distance": 8274.6,
+          "elevation_gain": 84.0,
+          "moving_time": 2966.0
         }
       },
       "Walk": {
@@ -30946,6 +30991,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2883.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21493654846"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3339.0
         }
       },
       "Yoga": {
@@ -30961,7 +31015,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:15:55.266340+00:00",
+  "generated_at": "2026-12-28T23:59:46.834827+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",

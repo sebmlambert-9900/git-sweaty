@@ -22566,5 +22566,44 @@
     "start_date_local": "2026-12-27T07:25:30Z",
     "type": "HighIntensityIntervalTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21493654846",
+    "moving_time": 3339.0,
+    "name": "Full Body @ PERFIT",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-28T08:03:19Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21496290027",
+    "moving_time": 4497.0,
+    "name": "Padel \ud83d\udc40 \ud83c\udfbe",
+    "raw_activity_type": "Workout",
+    "raw_type": "Padel",
+    "start_date_local": "2026-12-28T11:15:38Z",
+    "type": "Padel",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 8274.6,
+    "elevation_gain": 84.0,
+    "id": "21501053524",
+    "moving_time": 2966.0,
+    "name": "8km Cathedral Loop",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-28T18:39:12Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
