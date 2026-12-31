@@ -15659,6 +15659,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21505738787",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 8,
+      "name": "Full Body @ Kigali, Rwanda \ud83c\uddf7\ud83c\uddfc",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21530174507",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -31018,6 +31027,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2966.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21530174507"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3169.0
         }
       },
       "Yoga": {
@@ -31033,7 +31051,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T23:46:07.098387+00:00",
+  "generated_at": "2026-12-31T21:07:02.473211+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",

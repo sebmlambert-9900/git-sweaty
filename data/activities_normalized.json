@@ -22618,5 +22618,18 @@
     "start_date_local": "2026-12-29T07:09:34Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21530174507",
+    "moving_time": 3169.0,
+    "name": "Full Body @ Kigali, Rwanda \ud83c\uddf7\ud83c\uddfc",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-31T08:10:42Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
