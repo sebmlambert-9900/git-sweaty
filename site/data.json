@@ -15668,6 +15668,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21530174507",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 8,
+      "name": "Gorilla Trekking @ Volcanoes National Park \ud83c\uddf7\ud83c\uddfc \ud83e\udd8d",
+      "subtype": "Hike",
+      "type": "Hike",
+      "url": "https://www.strava.com/activities/21544887465",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -31049,9 +31058,22 @@
           "moving_time": 2957.0
         }
       }
+    },
+    "2027": {
+      "Hike": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21544887465"
+          ],
+          "count": 1,
+          "distance": 4144.3,
+          "elevation_gain": 239.0,
+          "moving_time": 4819.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:07:02.473211+00:00",
+  "generated_at": "2027-01-01T21:30:21.535856+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/17961122",
   "repo": "sebmlambert-9900/git-sweaty",
@@ -31132,6 +31154,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }

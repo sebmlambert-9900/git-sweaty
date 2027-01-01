@@ -22631,5 +22631,18 @@
     "start_date_local": "2026-12-31T08:10:42Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 4144.3,
+    "elevation_gain": 239.0,
+    "id": "21544887465",
+    "moving_time": 4819.0,
+    "name": "Gorilla Trekking @ Volcanoes National Park \ud83c\uddf7\ud83c\uddfc \ud83e\udd8d",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2027-01-01T08:49:42Z",
+    "type": "Hike",
+    "year": 2027
   }
 ]
